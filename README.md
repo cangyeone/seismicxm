@@ -238,7 +238,11 @@ Legacy experiment and analysis scripts (file names prefixed with **A***, **B***,
 
 ## License & Commercial Use
 
-This project is intended for **scientific research use**.
+This code is licensed under CC BY-NC-ND 4.0.
 
-* **Academic / Research use:** released under **GPLv3** (see [LICENSE](LICENSE))
-* **Commercial use:** please contact the authors to obtain a separate commercial license or permission
+Any academic use MUST:
+1. Obtain prior permission
+2. Explicitly cite the author
+3. Acknowledge the contribution as core methodology
+
+* **Commercial use / integration / redistribution:** please contact the corresponding author to obtain permission and discuss licensing terms (email below). 
